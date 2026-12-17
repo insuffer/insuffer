@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="968" viewBox="0 0 920 968">
+<rect width="920" height="968" fill="#fbfbfa"/>
+<rect x="56" y="52" width="7" height="7" fill="#6c5ce7"/>
+<text x="72" y="59" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" letter-spacing="3" fill="#6c5ce7">AGENT DEVELOPER · TOOL CALLING / MCP</text>
+<text x="56" y="118" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="44" font-weight="600" fill="#1a1a18">Lyo</text>
+<text x="56" y="152" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="16" fill="#4a4a45">构建 Agent 运行时与工具层，也持续向 AutoGPT、agno、Composio 等开源仓库贡献代码。</text>
+<text x="56" y="178" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#8a8a84">Agent 应用工程师 · 专注 Agent Harness / MCP / 评测与 Trace</text>
+<line x1="56" y1="196" x2="864" y2="196" stroke="#e7e7e1"/>
+<rect x="56" y="232" width="7" height="7" fill="#6c5ce7"/>
+<text x="72" y="240" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" letter-spacing="3" fill="#6c5ce7">MERGED PULL REQUESTS</text>
+<text x="864" y="240" text-anchor="end" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="12" fill="#b5b5ae">github.com/insuffer</text>
+<text x="56" y="316" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="72" font-weight="700" fill="#1a1a18">17</text>
+<text x="174" y="316" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#1a1a18">个 PR 已合并</text>
+<text x="56" y="348" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">分布在 12 个上游仓库</text>
+<line x1="56" y1="364" x2="864" y2="364" stroke="#e7e7e1"/>
+<rect x="56" y="374" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="392" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">A</text>
+<text x="98" y="392" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">Significant-Gravitas/AutoGPT</text>
+<text x="734" y="392" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="392" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 188.6k</text>
+<line x1="56" y1="410" x2="864" y2="410" stroke="#e7e7e1"/>
+<rect x="56" y="420" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="438" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">A</text>
+<text x="98" y="438" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">agno-agi/agno</text>
+<text x="734" y="438" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="438" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 43.5k</text>
+<line x1="56" y1="456" x2="864" y2="456" stroke="#e7e7e1"/>
+<rect x="56" y="466" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="484" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">C</text>
+<text x="98" y="484" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">ComposioHQ/composio</text>
+<text x="734" y="484" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="484" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 31.6k</text>
+<line x1="56" y1="502" x2="864" y2="502" stroke="#e7e7e1"/>
+<rect x="56" y="512" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="530" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">R</text>
+<text x="98" y="530" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">EverMind-AI/Raven</text>
+<text x="734" y="530" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="530" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 6.4k</text>
+<line x1="56" y1="548" x2="864" y2="548" stroke="#e7e7e1"/>
+<rect x="56" y="558" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="576" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">A</text>
+<text x="98" y="576" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">Agenta-AI/agenta</text>
+<text x="734" y="576" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="576" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 5k</text>
+<line x1="56" y1="594" x2="864" y2="594" stroke="#e7e7e1"/>
+<rect x="56" y="604" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="622" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">O</text>
+<text x="98" y="622" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">aipoch/open-science</text>
+<text x="734" y="622" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="622" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 4.1k</text>
+<line x1="56" y1="640" x2="864" y2="640" stroke="#e7e7e1"/>
+<rect x="56" y="650" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="668" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">N</text>
+<text x="98" y="668" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">Nano-Collective/nanocoder</text>
+<text x="734" y="668" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="668" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 2.6k</text>
+<line x1="56" y1="686" x2="864" y2="686" stroke="#e7e7e1"/>
+<rect x="56" y="696" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="714" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">M</text>
+<text x="98" y="714" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">MemTensor/memmy-agent</text>
+<text x="734" y="714" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="714" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 2.4k</text>
+<line x1="56" y1="732" x2="864" y2="732" stroke="#e7e7e1"/>
+<rect x="56" y="742" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="760" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">G</text>
+<text x="98" y="760" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">Syngnat/GoNavi</text>
+<text x="734" y="760" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">6 个 PR</text>
+<text x="864" y="760" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 2.1k</text>
+<line x1="56" y1="778" x2="864" y2="778" stroke="#e7e7e1"/>
+<rect x="56" y="788" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="806" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">A</text>
+<text x="98" y="806" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">julien040/anyquery</text>
+<text x="734" y="806" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="806" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 1.8k</text>
+<line x1="56" y1="824" x2="864" y2="824" stroke="#e7e7e1"/>
+<rect x="56" y="834" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="852" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">F</text>
+<text x="98" y="852" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">tpsdev-ai/flair</text>
+<text x="734" y="852" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="852" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 8</text>
+<line x1="56" y1="870" x2="864" y2="870" stroke="#e7e7e1"/>
+<rect x="56" y="880" width="26" height="26" rx="6" fill="#efedfb"/>
+<text x="69" y="898" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#6c5ce7">A</text>
+<text x="98" y="898" font-family="'Cascadia Code',Consolas,'SF Mono',monospace" font-size="15" fill="#1a1a18">pmark/arcadia</text>
+<text x="734" y="898" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#4a4a45">1 个 PR</text>
+<text x="864" y="898" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#8a8a84">☆ 1</text>
+<line x1="56" y1="916" x2="864" y2="916" stroke="#e7e7e1"/>
+<text x="56" y="948" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#b5b5ae">数据来源 GitHub REST API · 每日自动刷新</text>
+<text x="864" y="948" text-anchor="end" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#b5b5ae">更新于 2026-12-17 14:54 (UTC+8)</text>
+</svg>
