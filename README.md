@@ -34,12 +34,12 @@
 
 | 项目 | 已合并 PR | 项目 | 已合并 PR |
 | :--- | :--- | :--- | :--- |
-| **AutoGPT** ⭐188.6k | [#15363](https://github.com/Significant-Gravitas/AutoGPT/pull/15363) | **nanocoder** ⭐2.6k | [#1423](https://github.com/Nano-Collective/nanocoder/pull/1423) |
-| **agno** ⭐43.5k | [#11016](https://github.com/agno-agi/agno/pull/11016) | **memmy-agent** ⭐2.4k | [#505](https://github.com/MemTensor/memmy-agent/pull/505) |
-| **composio** ⭐31.6k | [#4780](https://github.com/ComposioHQ/composio/pull/4780) | **GoNavi** ⭐2.1k | [#1359](https://github.com/Syngnat/GoNavi/pull/1359) · [#1348](https://github.com/Syngnat/GoNavi/pull/1348) · [#1347](https://github.com/Syngnat/GoNavi/pull/1347) · [#1344](https://github.com/Syngnat/GoNavi/pull/1344) · [#1341](https://github.com/Syngnat/GoNavi/pull/1341) · [#1332](https://github.com/Syngnat/GoNavi/pull/1332) |
-| **Raven** ⭐6.4k | [#599](https://github.com/EverMind-AI/Raven/pull/599) | **anyquery** ⭐1.8k | [#96](https://github.com/julien040/anyquery/pull/96) |
-| **agenta** ⭐5k | [#7119](https://github.com/Agenta-AI/agenta/pull/7119) | **flair** ⭐8 | [#1820](https://github.com/tpsdev-ai/flair/pull/1820) |
-| **open-science** ⭐4.1k | [#2890](https://github.com/aipoch/open-science/pull/2890) | **arcadia** ⭐1 | [#721](https://github.com/pmark/arcadia/pull/721) |
+| **AutoGPT** ⭐188.6k | [#15363](https://github.com/Significant-Gravitas/AutoGPT/pull/15363) | **agno** ⭐43.5k | [#11016](https://github.com/agno-agi/agno/pull/11016) |
+| **composio** ⭐31.6k | [#4780](https://github.com/ComposioHQ/composio/pull/4780) | **Raven** ⭐6.4k | [#599](https://github.com/EverMind-AI/Raven/pull/599) |
+| **agenta** ⭐5k | [#7119](https://github.com/Agenta-AI/agenta/pull/7119) | **open-science** ⭐4.1k | [#2890](https://github.com/aipoch/open-science/pull/2890) |
+| **nanocoder** ⭐2.6k | [#1423](https://github.com/Nano-Collective/nanocoder/pull/1423) | **memmy-agent** ⭐2.4k | [#505](https://github.com/MemTensor/memmy-agent/pull/505) |
+| **GoNavi** ⭐2.1k | [#1359](https://github.com/Syngnat/GoNavi/pull/1359) · [#1348](https://github.com/Syngnat/GoNavi/pull/1348) · [#1347](https://github.com/Syngnat/GoNavi/pull/1347) · [#1344](https://github.com/Syngnat/GoNavi/pull/1344) · [#1341](https://github.com/Syngnat/GoNavi/pull/1341) · [#1332](https://github.com/Syngnat/GoNavi/pull/1332) | **anyquery** ⭐1.8k | [#96](https://github.com/julien040/anyquery/pull/96) |
+| **flair** ⭐8 | [#1820](https://github.com/tpsdev-ai/flair/pull/1820) | **arcadia** ⭐1 | [#721](https://github.com/pmark/arcadia/pull/721) |
 <!-- CONTRIBUTIONS:END -->
 
 > **Composio #4780** — 一个坏掉的工具 Schema 会拖垮整批工具加载。做了两层修复（隔离坏 Schema + 加载降级），补了 102 个测试。
