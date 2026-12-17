@@ -2,21 +2,6 @@
   <img src="assets/banner.svg" alt="Lyo — Agent 应用工程师" width="100%"/>
 </p>
 
-<p align="center">
-  做 Agent 运行时与工具层：让工具调用<b>可控</b>、执行过程<b>可观测</b>、效果<b>可评测</b>。
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=e8b34b" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=e8b34b" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=e8b34b" alt="Python"/>
-  <img src="https://img.shields.io/badge/MCP-0d1117?style=flat-square&logoColor=e8b34b" alt="MCP"/>
-  <img src="https://img.shields.io/badge/LangGraph-0d1117?style=flat-square&logoColor=e8b34b" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/vLLM-0d1117?style=flat-square&logoColor=e8b34b" alt="vLLM"/>
-</p>
-
----
-
 ### 开源贡献
 
 <!-- CONTRIBUTIONS:START -->
@@ -41,22 +26,3 @@
 | **GoNavi** ⭐2.1k | [#1359](https://github.com/Syngnat/GoNavi/pull/1359) · [#1348](https://github.com/Syngnat/GoNavi/pull/1348) · [#1347](https://github.com/Syngnat/GoNavi/pull/1347) · [#1344](https://github.com/Syngnat/GoNavi/pull/1344) · [#1341](https://github.com/Syngnat/GoNavi/pull/1341) · [#1332](https://github.com/Syngnat/GoNavi/pull/1332) | **anyquery** ⭐1.8k | [#96](https://github.com/julien040/anyquery/pull/96) |
 | **flair** ⭐8 | [#1820](https://github.com/tpsdev-ai/flair/pull/1820) | **arcadia** ⭐1 | [#721](https://github.com/pmark/arcadia/pull/721) |
 <!-- CONTRIBUTIONS:END -->
-
-> **Composio #4780** — 一个坏掉的工具 Schema 会拖垮整批工具加载。做了两层修复（隔离坏 Schema + 加载降级），补了 102 个测试。
-
----
-
-### 在做的东西
-
-| 项目 | 是什么 | 关键数字 |
-| :--- | :--- | :--- |
-| **QualiRoot** | 质量异常分析 Agent，工具调用 / 审批 / Trace 全链路 | Node · TypeScript |
-| **itnetwork** | 网络运维 Agent，多厂商设备工具层 | 7 个厂商包 · 63 个工具 · 266 项测试 |
-| **影片 RAG** | 混合检索 + bge-reranker + LangGraph | Hit@1 / Recall@3 = 10/10（36 部 · 20 题小评测集） |
-| **vLLM 验证** | Qwen2.5-7B-AWQ 推理部署 | Kaggle T4×2 · batch 32 · 1138 tok/s |
-
----
-
-<p align="center">
-  <sub>Agent Harness / Runtime · MCP 工具生态 · Eval 与可观测性 · 工具权限与沙箱</sub>
-</p>
